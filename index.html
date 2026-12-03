@@ -4359,21 +4359,20 @@ window.addEventListener('pagehide',stop);updateLabel();
 @media(max-width:680px){#my-things-cards{grid-template-columns:minmax(0,1fr)}}
 .my-things-card{
   position:relative;min-width:0;min-height:145px;margin-top:22px;
-  padding:34px 20px 20px;background:var(--card-color);border:1px solid var(--paper-edge);
+  padding:34px 20px 20px;background:#FAF8F4;border:1px solid var(--paper-edge);
   border-radius:var(--paper-shape);box-shadow:0 6px 12px #674d460b;
 }
 .my-things-card:nth-child(1){
-  --card-color:#F0EBF2;--paper-edge:#DCD2E0;--paper-shape:12px 27px 19px 12px;
-  border-left:12px solid #e4dff2;
+  --paper-edge:#DCD2E0;--paper-shape:12px 27px 19px 12px;
 }
 .my-things-card:nth-child(2){
-  --card-color:#E8EDE5;--paper-edge:#D1DACD;--paper-shape:24px 12px 28px 16px;
+  --paper-edge:#D1DACD;--paper-shape:24px 12px 28px 16px;
 }
 .my-things-card:nth-child(3){
-  --card-color:#FAF8F4;--paper-edge:#E3DCD2;--paper-shape:18px 18px 36px 36px;
+  --paper-edge:#E3DCD2;--paper-shape:18px 18px 36px 36px;
 }
 .my-things-card:nth-child(4){
-  --card-color:#F1F4EE;--paper-edge:#DBE1D6;--paper-shape:29px 18px 18px 29px;
+  --paper-edge:#DBE1D6;--paper-shape:29px 18px 18px 29px;
 }
 .my-things-card::before{
   content:"";position:absolute;left:48%;top:-23px;width:62px;height:53px;
@@ -4385,6 +4384,8 @@ window.addEventListener('pagehide',stop);updateLabel();
 .my-things-card:nth-child(3){--paper-sticker:url("pegatina-cuaderno-birrete.png");--sticker-angle:-7deg}
 .my-things-card:nth-child(4){--paper-sticker:url("pegatina-cuaderno-corazon.png");--sticker-angle:12deg}
 #panel-my-things .my-things-card header button{border-radius:50%;font-size:24px;line-height:1}
+#panel-my-things .my-things-card:nth-child(odd) header button{background:#EEE8F0;border-color:#DCD2E0}
+#panel-my-things .my-things-card:nth-child(even) header button{background:#E8EDE5;border-color:#D1DACD}
 .my-things-card header,.my-things-actions{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .my-things-card h2,#my-things-editor h2{margin:0;font:700 23px/1.2 "Josefin Sans",system-ui,sans-serif}
 #panel-my-things button{min-width:44px;min-height:44px;border:1px solid #B7C1B4;border-radius:10px;background:#fcfdfc;color:inherit;font:inherit;cursor:pointer}
