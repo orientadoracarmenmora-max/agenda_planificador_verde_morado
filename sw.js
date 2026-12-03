@@ -1,6 +1,6 @@
 const scope = self.registration.scope;
 const prefix = 'carmen-agenda:' + scope;
-const cacheName = prefix + ':alumnado-verde-paridad-v2';
+const cacheName = prefix + ':alumnado-verde-salvia-v3';
 const home = new URL('./', scope).href;
 const files = ["./pegatinas-rosa.js?v=nov26","./", "./20fc9b6fc618e7c3.woff2", "./5bc49d41f32810a1.woff2", "./7a0049db01fdd8fc.woff2", "./94b0e8fc568c1361.woff2", "./e3e520cb7468f2ef.woff2", "./f273cf2c9ce9bc7d.woff2", "./barlowcondensed-OFL.txt", "./caveat-OFL.txt", "./dmserifdisplay-OFL.txt", "./nunito-OFL.txt", "./fonts.css", "./apple-touch-icon.png", "./favicon-32.png", "./icon-192-rosa-topo.png", "./icon-192.png", "./icon-512-rosa-topo.png", "./icon-512.png", "./icon.svg", "./index.html", "./manifest.webmanifest?v=modelo-v1", "./pwa.css", "./pwa.js?v=agenda-update-v5", "./pegatina-cuaderno-avion.png", "./pegatina-cuaderno-birrete.png", "./pegatina-cuaderno-calculadora.png", "./pegatina-cuaderno-corazon-azul.png", "./pegatina-cuaderno-corazon.png", "./pegatina-cuaderno-estuche.png", "./pegatina-cuaderno-guirnalda.png", "./pegatina-cuaderno-sobre.png", "./pegatina-cuaderno-taza.png", "./cinta-cuaderno-cuadros-diagonal.png", "./cinta-cuaderno-cuadros-flores.png", "./cinta-cuaderno-flores-rosas.png", "./pegatina-cuaderno-banderines-rosas.png", "./pegatina-cuaderno-lapices-florales.png", "./pegatina-cuaderno-rama-verde.png", "./pegatina-cuaderno-ramas-olivo.png", "./pegatina-cuaderno-tulipan-naranja.png"];
 

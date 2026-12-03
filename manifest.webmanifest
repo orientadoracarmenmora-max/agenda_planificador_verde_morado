@@ -6,8 +6,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f8f6fa",
-  "theme_color": "#586e54",
+  "background_color": "#FAF8F4",
+  "theme_color": "#596B57",
   "icons": [
     {
       "src": "icon-192-rosa-topo.png",
