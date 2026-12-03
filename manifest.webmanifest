@@ -1,0 +1,25 @@
+{
+  "id": "/agenda_planificador_verde_morado/",
+  "name": "Mi agenda · Carmen Mora",
+  "short_name": "Mi agenda",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f6fa",
+  "theme_color": "#586e54",
+  "icons": [
+    {
+      "src": "icon-192-rosa-topo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512-rosa-topo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
