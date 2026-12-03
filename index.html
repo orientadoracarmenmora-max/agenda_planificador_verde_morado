@@ -414,8 +414,8 @@ window.agendaSchoolDays=(()=>{
 @media print { #school-days-settings { display: none; } }
 </style>
 <style id="planner-holidays">
-#planner .day-band .calendar-head.school-holiday { background: #f5f7f4; color: #403943; }
-#planner .calendar-lane.school-holiday { background: #f8faf8; }
+#planner .day-band .calendar-head.school-holiday { background: #EEE8F0; color: #504657; }
+#planner .calendar-lane.school-holiday { background: #F7F4F8; }
 @media screen {
   #planner .day-band .calendar-head:not(.school-holiday), #planner .calendar-lane:not(.school-holiday) { background:#fbfaf9; }
 
@@ -1568,7 +1568,7 @@ function hookCalendar(){const w=cf.contentWindow;if(!w.calendarStore)return;cons
 #carmen-diary .day-paper:before{content:'';position:absolute;right:0;top:0;width:83px;height:38px;border-radius:0 16px 0 80%;background:#e3e7e1;opacity:.5;pointer-events:none}
 #carmen-diary .day-paper>div{position:relative}
 #carmen-diary .datebar,#carmen-diary.non-school .datebar{background:transparent;padding:0;margin-top:21px;margin-bottom:23px}
-#carmen-diary.non-school #non-school-label{display:table;padding:3px 10px;border-radius:12px;background:#f3f5f2;color:#828b7a;margin:0 auto 20px;font-size:11px}
+#carmen-diary.non-school #non-school-label{display:table;padding:3px 10px;border-radius:12px;background:#EEE8F0;color:#504657;margin:0 auto 20px;font-size:11px}
 #carmen-diary.non-school .datebar{margin-bottom:8px}
 #carmen-diary .sheet{border-color:#e8e3e9}
 #carmen-diary .closing{background:white}
@@ -4354,7 +4354,7 @@ window.addEventListener('pagehide',stop);updateLabel();
 .switcher:has(#tab-my-things) button{white-space:normal!important}
 @media(max-width:680px){.switcher:has(#tab-my-things){grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 
-#panel-my-things{max-width:1220px;margin:0 auto;padding:clamp(20px,4vw,48px);font:16px/1.45 Nunito,system-ui,sans-serif;color:#41503d}
+#panel-my-things{max-width:1220px;margin:0 auto;padding:clamp(20px,4vw,48px);font:16px/1.45 Nunito,system-ui,sans-serif;color:#403943}
 #my-things-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:26px}
 @media(max-width:680px){#my-things-cards{grid-template-columns:minmax(0,1fr)}}
 .my-things-card{
@@ -4363,17 +4363,17 @@ window.addEventListener('pagehide',stop);updateLabel();
   border-radius:var(--paper-shape);box-shadow:0 6px 12px #674d460b;
 }
 .my-things-card:nth-child(1){
-  --card-color:#f5f4fb;--paper-edge:#eee0e5;--paper-shape:12px 27px 19px 12px;
+  --card-color:#F0EBF2;--paper-edge:#DCD2E0;--paper-shape:12px 27px 19px 12px;
   border-left:12px solid #e4dff2;
 }
 .my-things-card:nth-child(2){
-  --card-color:#f3f5f2;--paper-edge:#efe5d7;--paper-shape:24px 12px 28px 16px;
+  --card-color:#E8EDE5;--paper-edge:#D1DACD;--paper-shape:24px 12px 28px 16px;
 }
 .my-things-card:nth-child(3){
-  --card-color:#f3f5f1;--paper-edge:#ece1da;--paper-shape:18px 18px 36px 36px;
+  --card-color:#FAF8F4;--paper-edge:#E3DCD2;--paper-shape:18px 18px 36px 36px;
 }
 .my-things-card:nth-child(4){
-  --card-color:#f8f5fb;--paper-edge:#efdfdf;--paper-shape:29px 18px 18px 29px;
+  --card-color:#F1F4EE;--paper-edge:#DBE1D6;--paper-shape:29px 18px 18px 29px;
 }
 .my-things-card::before{
   content:"";position:absolute;left:48%;top:-23px;width:62px;height:53px;
@@ -4387,10 +4387,10 @@ window.addEventListener('pagehide',stop);updateLabel();
 #panel-my-things .my-things-card header button{border-radius:50%;font-size:24px;line-height:1}
 .my-things-card header,.my-things-actions{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .my-things-card h2,#my-things-editor h2{margin:0;font:700 23px/1.2 "Josefin Sans",system-ui,sans-serif}
-#panel-my-things button{min-width:44px;min-height:44px;border:1px solid #98b093;border-radius:10px;background:#fcfdfc;color:inherit;font:inherit;cursor:pointer}
+#panel-my-things button{min-width:44px;min-height:44px;border:1px solid #B7C1B4;border-radius:10px;background:#fcfdfc;color:inherit;font:inherit;cursor:pointer}
 .my-things-card ul{margin:10px 0 0;padding:0;list-style:none}
-.my-things-card li{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:6px;border-top:1px solid #c6d3c3;padding:8px 0}
-.my-things-card li input{width:24px;height:24px;margin:10px 4px;accent-color:#79584f}
+.my-things-card li{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:6px;border-top:1px solid #D4DAD1;padding:8px 0}
+.my-things-card li input{width:24px;height:24px;margin:10px 4px;accent-color:#596B57}
 #panel-my-things .my-things-row-tools{grid-column:2 / -1;display:flex;gap:6px;justify-content:flex-end}
 #panel-my-things .my-things-row-tools[hidden]{display:none}
 #panel-my-things .my-things-row-tools button{
@@ -4414,7 +4414,7 @@ window.addEventListener('pagehide',stop);updateLabel();
   position:relative;border-radius:10px;background:#E8EDE5;color:#698862;font-size:19px;
 }
 .my-things-card li:has(:checked) strong{text-decoration:line-through}
-#panel-my-things dialog{max-width:min(460px,calc(100% - 24px));width:100%;padding:20px;border:1px solid #98b093;border-radius:16px;background:#fbfcfb;color:inherit}
+#panel-my-things dialog{max-width:min(460px,calc(100% - 24px));width:100%;padding:20px;border:1px solid #B7C1B4;border-radius:16px;background:#FAF8F4;color:inherit}
 #panel-my-things #my-things-delete{padding:clamp(22px,5vw,32px)}
 #my-things-delete form{display:grid;gap:16px}
 #panel-my-things #my-things-delete h2{margin:0;line-height:1.15;font-size:clamp(25px,4vw,36px)!important}
@@ -4423,8 +4423,8 @@ window.addEventListener('pagehide',stop);updateLabel();
 #my-things-delete .my-things-actions button{padding-inline:13px}
 #panel-my-things dialog::backdrop{background:#39292466}
 #my-things-editor label{display:grid;gap:5px;margin:14px 0}
-#my-things-editor :is(input,textarea,select){width:100%;padding:8px;border:1px solid #98b093;border-radius:8px;font:inherit;color:inherit}
-#my-things-editor button[value=save]{background:#597054;color:white}
+#my-things-editor :is(input,textarea,select){width:100%;padding:8px;border:1px solid #B7C1B4;border-radius:8px;font:inherit;color:inherit}
+#my-things-editor button[value=save]{background:#596B57;color:white}
 </style>
 <script>
 document.addEventListener('DOMContentLoaded',()=>{
@@ -5127,7 +5127,7 @@ body > .agenda-toolbar{min-height:45px;padding:4px 12px;background:#fcfdfc;borde
 #planner #weekly-schedule .day-band .band-title{background:#E8EDE5!important;color:#403943!important}
 #planner #app #weekly-schedule .day-band .calendar-head{background:#E8EDE5!important;color:#403943!important;border-color:#dae2d8!important}
 #planner #app #weekly-schedule .day-band .calendar-head.is-today{background:#EAE2ED!important;box-shadow:inset 0 0 0 2px #596B57}
-#planner #app #weekly-schedule .day-band .calendar-head.school-holiday:not(.is-today){background:#f4f6f4!important}
+#planner #app #weekly-schedule .day-band .calendar-head.school-holiday:not(.is-today){background:#EEE8F0!important;color:#504657!important}
 @media(max-width:750px){body > nav.switcher[role="tablist"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;padding:6px 10px!important;gap:6px!important}}
 @media(max-width:480px){body > .agenda-toolbar{flex-wrap:wrap;padding-inline:6px}.agenda-toolbar .top-resource-actions{margin-left:auto}}
 }</style><style>@media screen{#planner #app .unavailable-form > .unavailable-submit{margin-top:20px!important}}</style><style>
